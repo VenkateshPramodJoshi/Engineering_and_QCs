@@ -141,10 +141,10 @@ def batch_process_all_slides(wsi_dir, geojson_dir, input_patches_dir, output_pat
 
 
 if __name__ == "__main__":
-    WSI_DIRECTORY = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_Prostate_760"
-    GEOJSON_DIRECTORY = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_Prostate_760/Annotations"
-    INPUT_PATCHES_ROOT = "/N/project/prostate_cancer_ai/Venkatesh/BCR_GECKO/IUSM_760_normalized_patches_3"
-    OUTPUT_PATCHES_ROOT = "/N/project/prostate_cancer_ai/Venkatesh/BCR_GECKO/IUSM_760_spie_filteredpatches"
+    WSI_DIRECTORY = "/path/to/your/wsi/directory/"
+    GEOJSON_DIRECTORY = "/path/to/your/geojson/format/annotation/directory/"
+    INPUT_PATCHES_ROOT = "/path/to/extracted/patches/from/wsi"
+    OUTPUT_PATCHES_ROOT = "/path/to/save/filtered/patches/"
     SCALE_FACTORS_JSON = "./scale_factors.json"  # produced by find_scale_factor_all_slides.py
 
     batch_process_all_slides(
