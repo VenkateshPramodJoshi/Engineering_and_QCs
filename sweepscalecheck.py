@@ -50,7 +50,7 @@ def sweep_scale_factors(wsi_path, geojson_path, out_png,
 
 
 if __name__ == "__main__":
-    WSI_PATH = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_Prostate_760//S21-29905_A7.tif"
-    GEOJSON_PATH = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_Prostate_760/Annotations/S21-29905_A7.geojson"
+    WSI_PATH = "/path/to/your/wsi/directory/filename.tif"
+    GEOJSON_PATH = "/path/to/your/geojson/directory/filename.geojson"
     OUT_PNG = "S21-29905_A7_scale_sweep.png"
     sweep_scale_factors(WSI_PATH, GEOJSON_PATH, OUT_PNG)
