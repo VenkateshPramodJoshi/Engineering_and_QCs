@@ -12,13 +12,13 @@ GIRDER_SETTING_CORE_CACHE_CONFIG='{"cache.global.backend": "dogpile.cache.redis"
 
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
-DSA_URL   = "https://dsa.sca.iu.edu/dsa/api/v1/homepage/assets"
-API_KEY   = "IgYTG9Pnt8Lh963e3DPocZZkkXITS8BawA9svIuQ"
-FOLDER_ID = "6abd4d56ad69d98de93c7e29"
-TIF_DIR   = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_790_Huron_Yamlak_2/"
-Sample_path = "/N/slate/vpjoshi/"
+DSA_URL   = "/dsa/homepage/folder/name"
+API_KEY   = "API_Key_DSA_account"
+FOLDER_ID = "FolderID_DSA_repo"
+TIF_DIR   = "/path/to/tif/svs/files"
+Sample_path = "path/to/your/code/repo"
 #SVS_DIR   = "/N/project/prostate_cancer_ai/Histopathology_Dataset/790_Motic_Yamlak/"
-LOG_FILE  = os.path.join(Sample_path, "upload_log_790_2.txt") #REPLACE WITH TIF_DIR incase of tif images(original version is on tif
+LOG_FILE  = os.path.join(Sample_path, "logfilecreated.txt") #REPLACE WITH TIF_DIR incase of tif images(original version is on tif
 CHUNK_SIZE = 64 * 1024 * 1024   # 64 MB per chunk
 # ──────────────────────────────────────────────────────────────────────────────
 
