@@ -52,7 +52,7 @@ from PIL import Image
 #    pass
 
 if __name__ == "__main__":
-    IMAGE_FILE = "/N/project/prostate_cancer_ai/Histopathology_Dataset/LEOPARD/Cancerous_LEOPARD_Patches/Cancerous_patches/"
+    IMAGE_FILE = "/path/to/your/patches/folder"
     
     # os.walk yields: current folder path, subdirectories, and filenames
     for root, dirs, files in os.walk(IMAGE_FILE):
