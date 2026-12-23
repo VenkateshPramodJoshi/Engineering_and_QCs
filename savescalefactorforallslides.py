@@ -125,6 +125,6 @@ def batch_scan(wsi_dir, geojson_dir, wsi_exts=("*.svs", "*.tif")):
 
 
 if __name__ == "__main__":
-    WSI_DIRECTORY = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_Prostate_760"
-    GEOJSON_DIRECTORY = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_Prostate_760/Annotations"
+    WSI_DIRECTORY = "/path/to/your/wsi/directory/"
+    GEOJSON_DIRECTORY = "/path/to/your/geojson/directory"
     batch_scan(WSI_DIRECTORY, GEOJSON_DIRECTORY)
