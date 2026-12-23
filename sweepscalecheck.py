@@ -52,5 +52,5 @@ def sweep_scale_factors(wsi_path, geojson_path, out_png,
 if __name__ == "__main__":
     WSI_PATH = "/path/to/your/wsi/directory/filename.tif"
     GEOJSON_PATH = "/path/to/your/geojson/directory/filename.geojson"
-    OUT_PNG = "S21-29905_A7_scale_sweep.png"
+    OUT_PNG = "filename.png"
     sweep_scale_factors(WSI_PATH, GEOJSON_PATH, OUT_PNG)
