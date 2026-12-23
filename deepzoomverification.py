@@ -76,7 +76,7 @@ def summarize(rows):
 
 if __name__ == "__main__":
     # fill in for a failing slide, e.g. S21-39903_C3
-    WSI_PATH = "/N/project/prostate_cancer_ai/Histopathology_Dataset/IUSM_Prostate_760/S21-39903_C3.tif"
+    WSI_PATH = "/path/to/wsi/filename.tif"
     LEVEL = 16
     TILE_SIZE = 448
     # from the earlier diagnostic: poly maps to x[11.0,20.8] y[3.3,15.3]
